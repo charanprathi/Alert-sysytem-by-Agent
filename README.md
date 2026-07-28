@@ -27,3 +27,7 @@ An AI-powered emergency email monitoring system that watches a Gmail inbox 24/7 
 
 ## Live Demo
 https://emergencydashboard.online
+
+## System Architecture Flow
+
+![Emergency Monitor Flow Architecture](architecture.svg)
