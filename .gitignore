@@ -1,0 +1,6 @@
+emergency_monitor/.env
+emergency_monitor/alerts.db
+emergency_monitor/*.log
+emergency_env/
+__pycache__/
+*.pyc
